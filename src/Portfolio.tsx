@@ -236,7 +236,7 @@ const Portfolio: React.FC = () => {
                   </a>
                 </div>
                 <p className="text-sm text-tui-dim mt-1 leading-relaxed">
-                  Music source separation inference library with one Separator API over HTDemucs, BS-RoFormer, Mel-Band RoFormer, and SCNet. Around 6x faster than upstream Demucs at equal quality. Ships a CLI, Python API, Cog/Replicate deployment, and an npm package for in-browser WebGPU inference.                </p>
+                  Music source separation inference library with one Separator API over HTDemucs, BS-RoFormer, Mel-Band RoFormer, and SCNet. Up to 10x faster than upstream Demucs on H200 GPUs at equal quality. Ships a CLI, Python API, Cog/Replicate deployment, and an npm package for in-browser WebGPU inference.                </p>
               </div>
             </div>
           </div>
@@ -288,7 +288,7 @@ const Portfolio: React.FC = () => {
                 </div>
                 <div className="text-xs text-tui-yellow mt-1">research in progress</div>
                 <p className="text-sm text-tui-dim mt-1 leading-relaxed">
-                  Research stack for automatic lyric transcription: source separation, VAD, long-form inference, finetuning, and evaluation across Whisper, Qwen3, Canary, and Parakeet TDT. Finetunes all four architectures on ~1,900 hours of music; an eight-system ROVER ensemble reaches 12.6% WER on Jam-ALT, ahead of every published result including commercial systems.
+                  Research stack for automatic lyric transcription: source separation, VAD, long-form inference, finetuning, and evaluation. Running a frozen-protocol comparison of 9 ASR architectures (Whisper, Qwen3-ASR, Canary, Parakeet, Nemotron, and more), zero-shot and fine-tuned on ~1,900 hours of music, on a custom Slurm harness over H200 GPUs.
                 </p>
               </div>
             </div>
